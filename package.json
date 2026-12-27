@@ -1,0 +1,19 @@
+{
+  "name": "athlew-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "node scripts/build-assets.mjs",
+    "test": "node --test scripts/verify-assets.test.mjs",
+    "check": "npm run build && npm test",
+    "dry-run": "npm run check && cf deploy ./dist --dry-run"
+  },
+  "devDependencies": {
+    "cf": "1.4.0"
+  },
+  "packageManager": "npm@12.2.3"
+}
