@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="560" viewBox="0 0 600 560" fill="none">
+  <defs>
+    <linearGradient id="fabric" x1="140" y1="132" x2="480" y2="455" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b2c3a"/><stop offset="1" stop-color="#201a26"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="127" y1="132" x2="464" y2="467" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e9b9b5"/><stop offset="1" stop-color="#9e6c84"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#bc8b9d" opacity=".2">
+    <circle cx="300" cy="280" r="199"/>
+    <circle cx="300" cy="280" r="178" stroke-dasharray="2 7"/>
+    <path d="M87 280h426M300 67v426" opacity=".6"/>
+  </g>
+  <path d="M139 142l31-15c10 17 34 17 44 0l31 15c12 5 22 15 31 26l26 34-40 28-19-23v113c0 11-7 18-18 18h-66c-11 0-18-7-18-18V207l-19 23-40-28 26-34c9-11 19-21 31-26Zm185 82h131c13 29 18 65 17 102l-10 117c-1 8-5 13-13 13h-33c-8 0-11-5-12-13l-15-112-15 112c-1 8-5 13-13 13h-32c-8 0-12-5-13-13l-9-117c-2-37 4-73 17-102Z" fill="url(#fabric)" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M163 131c6 27 49 27 57 0m-78 184h100m75-62h145m-74 75 1-40m-70 149h57m27 0h56" stroke="#dbadbc" stroke-opacity=".48" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

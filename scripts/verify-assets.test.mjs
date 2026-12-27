@@ -68,3 +68,25 @@ test("el build rechaza archivos ajenos y posibles credenciales", async () => {
     await rm(isolated, { recursive: true, force: true });
   }
 });
+
+test("el catálogo y todos los pedidos de WhatsApp de la V2 conservan sus datos", async context => {
+  const { products, colors, contact } = await import("../dist/catalog.mjs");
+  const { orderDetails, orderVariants, whatsappURL } = await import("../dist/order.mjs");
+  for (const color of Object.values(colors)) assert.match(color.swatch, /^#[0-9a-f]{6}$/i);
+  assert.equal(new Set(products.map(product => product.id)).size, products.length);
+  let configurations = 0;
+  for (const product of products.filter(product => product.published)) {
+    for (const row of orderVariants(product)) {
+      const details = orderDetails(product, row, 2);
+      assert(details, `Configuración inválida: ${product.id}`);
+      const url = new URL(whatsappURL(details));
+      assert.equal(url.origin, "https://wa.me");
+      assert.equal(url.pathname, `/${contact.whatsappNumber}`);
+      assert(url.searchParams.get("text").includes(product.name));
+      assert(url.searchParams.get("text").includes("Cantidad: 2"));
+      assert.equal(orderDetails(product, row, 0), null);
+      configurations++;
+    }
+  }
+  context.diagnostic(`${products.filter(product => product.published).length} productos publicados, ${Object.keys(colors).length} colores y ${configurations} configuraciones verificadas.`);
+});

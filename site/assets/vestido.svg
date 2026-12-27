@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="560" viewBox="0 0 600 560" fill="none">
+  <defs>
+    <linearGradient id="fabric" x1="140" y1="132" x2="480" y2="455" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3b2c3a"/><stop offset="1" stop-color="#201a26"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="127" y1="132" x2="464" y2="467" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e9b9b5"/><stop offset="1" stop-color="#9e6c84"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#bc8b9d" opacity=".2">
+    <circle cx="300" cy="280" r="199"/>
+    <circle cx="300" cy="280" r="178" stroke-dasharray="2 7"/>
+    <path d="M87 280h426M300 67v426" opacity=".6"/>
+  </g>
+  <path d="M235 113h43c0 28 8 45 22 45s22-17 22-45h43c1 26 9 51 29 76l-39 80c20 49 59 99 96 150-26 5-48 21-76 20-28-1-40-9-75-9s-47 8-75 9c-28 1-50-15-76-20 37-51 76-101 96-150l-39-80c20-25 28-50 29-76Z" fill="url(#fabric)" stroke="url(#edge)" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M245 269c32 15 78 15 110 0m-86 17c-7 51-23 99-44 153m106-153c7 51 23 99 44 153m-75-145v135" stroke="#dbadbc" stroke-opacity=".48" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

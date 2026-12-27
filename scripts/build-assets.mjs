@@ -46,7 +46,7 @@ if (allowed.size !== files.length || !allowed.has("index.html")) throw new Error
 
 const payload = new Map();
 for (const relative of files) {
-  if (!/^(?:assets\/)?[a-zA-Z0-9_-]+\.(?:html|css|m?js|png|svg|webp|jpg|jpeg|woff2)$/.test(relative)) {
+  if (!/^(?:assets\/(?:[a-zA-Z0-9_-]+\/)*)?[a-zA-Z0-9_-]+\.(?:html|css|m?js|png|svg|webp|avif|jpg|jpeg|ico|woff2?)$/.test(relative)) {
     throw new Error(`Archivo no permitido: ${relative}`);
   }
   const bytes = await readFile(await regularPath(sourceRoot, relative));

@@ -1,4 +1,21 @@
 {
-  "source": ".",
-  "files": ["index.html", "script.js", "styles.css"]
+  "source": "site",
+  "files": [
+    "assets/athlew-rose.png",
+    "assets/bvd.svg",
+    "assets/casaca.svg",
+    "assets/conjunto.svg",
+    "assets/favicon.png",
+    "assets/guante.svg",
+    "assets/pantalon.svg",
+    "assets/pedreria.svg",
+    "assets/polo.svg",
+    "assets/vestido.svg",
+    "catalog.mjs",
+    "index.html",
+    "order.mjs",
+    "script.js",
+    "styles.css",
+    "theme.js"
+  ]
 }

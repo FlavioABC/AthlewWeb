@@ -8,3 +8,10 @@
 .dev.vars
 .dev.vars.*
 *.log
+/docs/
+/backups/
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
